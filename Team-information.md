@@ -1,5 +1,5 @@
 | Name     | Roll No | USN No         |
 |----------|---------|----------------|
-| Shankar  | 833     | 01FE24BME106   |
-| Hemant   | 808     | 01FE24BME078   |
-| Girish   | 817     | 01FE24BME088   |
+| Shankarappa Belavadi  | 833     | 01FE24BME106   |
+| Hemant Lukk  | 808     | 01FE24BME078   |
+| Girish  Basapur | 817     | 01FE24BME088   |
